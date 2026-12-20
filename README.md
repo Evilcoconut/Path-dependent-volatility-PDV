@@ -1,8 +1,8 @@
 # Path-Dependent Volatility
 
-Code accompanying the master's thesis *Path Dependent Volatility* (Department of Mathematical Sciences, University of Copenhagen, 2026).
+Code accompanying the master's thesis *Path Dependent Volatility*.
 
-The repository implements Trust-Region Variable Projection estimation for discrete-time Path-Dependent Volatility (PDV) models across six memory kernels (`PL`, `TSPL`, `1exp`, `2exp`, `3exp`, `gamma`), static and rolling-$\beta$ extensions for S&P 500 implied (VIX) and next-day realized volatility, and Monte Carlo option pricing for the continuous-time four-factor Markovian `2exp` PDV SDE.
+The repository implements Trust-Region Variable Projection estimation for discrete-time Path-Dependent Volatility (PDV) models across six memory kernels (`PL`, `TSPL`, `1exp`, `2exp`, `3exp`, `gamma`), static and rolling-beta extensions for S&P 500 implied (VIX) and next-day realized volatility, and Monte Carlo option pricing for the continuous-time four-factor Markovian `2exp` PDV SDE.
 
 ## Setup
 
